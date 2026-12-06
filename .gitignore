@@ -1,0 +1,11 @@
+/.venv/
+__pycache__/
+.env
+.env.*
+/data/
+/Kronos/pretrained/
+/Kronos/finetune_csv/data/
+/Kronos/finetune_csv/finetuned/
+/reports/katilim_v2_backtest_predictions.csv
+*.safetensors
+*.db

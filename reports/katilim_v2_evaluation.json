@@ -1,0 +1,48 @@
+{
+  "model": "katilim_daily_v2",
+  "seed": 42,
+  "token_metrics": {
+    "train": {
+      "evaluated_windows": 2048,
+      "horizon_tokens": 10240,
+      "loss": 2.484676666557789,
+      "s1_accuracy": 0.200390625,
+      "s2_accuracy": 0.42451171875,
+      "joint_accuracy": 0.09599609375
+    },
+    "val": {
+      "evaluated_windows": 2048,
+      "horizon_tokens": 10240,
+      "loss": 2.862500160932541,
+      "s1_accuracy": 0.14736328125,
+      "s2_accuracy": 0.38662109375,
+      "joint_accuracy": 0.0779296875
+    },
+    "test": {
+      "evaluated_windows": 2048,
+      "horizon_tokens": 10240,
+      "loss": 2.9764563776552677,
+      "s1_accuracy": 0.14482421875,
+      "s2_accuracy": 0.36865234375,
+      "joint_accuracy": 0.07255859375
+    }
+  },
+  "financial_test": {
+    "predictions": 234,
+    "symbols": 78,
+    "direction_accuracy": 0.4700854700854701,
+    "balanced_direction_accuracy": 0.4883720930232558,
+    "always_up_baseline_accuracy": 0.5512820512820513,
+    "up_precision": 0.5333333333333333,
+    "up_recall": 0.31007751937984496,
+    "down_recall": 0.6666666666666666,
+    "mae_return_pct": 7.170159178494941,
+    "rmse_return_pct": 10.373573698003192,
+    "bias_return_pct": -1.9928560400510495,
+    "r2_return": -0.8208134638554594,
+    "high_confidence_predictions": 154,
+    "high_confidence_direction_accuracy": 0.42207792207792205,
+    "test_date_start": "2026-02-25",
+    "test_date_end": "2026-08-26"
+  }
+}

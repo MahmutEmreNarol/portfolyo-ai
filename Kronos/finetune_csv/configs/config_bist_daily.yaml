@@ -1,0 +1,56 @@
+data:
+  data_path: "Kronos/finetune_csv/data/katilim_grouped_v2.csv"
+  lookback_window: 400
+  predict_window: 5
+  max_context: 512
+  clip: 5.0
+  train_ratio: 0.8
+  val_ratio: 0.1
+  test_ratio: 0.1
+
+training:
+  tokenizer_epochs: 15
+  basemodel_epochs: 15
+  batch_size: 32
+  log_interval: 10
+  num_workers: 4
+  seed: 42
+  early_stopping_patience: 2
+  early_stopping_min_epochs: 3
+  tokenizer_early_stopping_min_delta: 0.00005
+  basemodel_early_stopping_min_delta: 0.0015
+  
+  tokenizer_learning_rate: 0.0002
+  predictor_learning_rate: 0.000001
+  
+  adam_beta1: 0.9
+  adam_beta2: 0.95
+  adam_weight_decay: 0.1
+  accumulation_steps: 1
+
+model_paths:
+  pretrained_tokenizer: "Kronos/pretrained/Kronos-Tokenizer-base"
+  pretrained_predictor: "Kronos/pretrained/Kronos-base"
+  
+  exp_name: "katilim_daily_v2"
+  base_path: "Kronos/finetune_csv/finetuned/"
+  
+  base_save_path: ""
+  finetuned_tokenizer: ""
+  
+  tokenizer_save_name: "tokenizer"
+  basemodel_save_name: "basemodel"
+
+experiment:
+  name: "kronos_katilim_finetune_v2"
+  description: "Finetune Kronos model on grouped 5-year BIST Katilim data"
+  use_comet: false
+  
+  train_tokenizer: true
+  train_basemodel: true
+  
+  skip_existing: false
+
+device:
+  use_cuda: true
+  device_id: 0

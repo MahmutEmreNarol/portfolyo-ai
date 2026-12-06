@@ -1,0 +1,38 @@
+{
+  "pretrained_kronos_base": {
+    "predictions": 234,
+    "symbols": 78,
+    "direction_accuracy": 0.47435897435897434,
+    "balanced_direction_accuracy": 0.47984496124031006,
+    "always_up_baseline_accuracy": 0.5512820512820513,
+    "up_precision": 0.5288461538461539,
+    "up_recall": 0.4263565891472868,
+    "down_recall": 0.5333333333333333,
+    "mae_return_pct": 19.878605909881664,
+    "rmse_return_pct": 28.28090267365206,
+    "bias_return_pct": -6.594691853023206,
+    "r2_return": -12.533034754074308,
+    "high_confidence_predictions": 216,
+    "high_confidence_direction_accuracy": 0.48148148148148145,
+    "test_date_start": "2026-02-25",
+    "test_date_end": "2026-08-26"
+  },
+  "old_bist_finetune_reference_only": {
+    "predictions": 234,
+    "symbols": 78,
+    "direction_accuracy": 0.4829059829059829,
+    "balanced_direction_accuracy": 0.4955703211517165,
+    "always_up_baseline_accuracy": 0.5512820512820513,
+    "up_precision": 0.5454545454545454,
+    "up_recall": 0.37209302325581395,
+    "down_recall": 0.6190476190476191,
+    "mae_return_pct": 28.383093560986218,
+    "rmse_return_pct": 45.4662624038637,
+    "bias_return_pct": -3.390911413293044,
+    "r2_return": -33.97737159090651,
+    "high_confidence_predictions": 221,
+    "high_confidence_direction_accuracy": 0.497737556561086,
+    "test_date_start": "2026-02-25",
+    "test_date_end": "2026-08-26"
+  }
+}
